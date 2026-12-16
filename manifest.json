@@ -1,12 +1,40 @@
 {
-  "id": "animeav1",
-  "name": "AnimeAV1",
-  "description": "Anime en español (SUB y Latino) desde AnimeAV1",
-  "version": "1.0.0",
-  "author": "TuNombre",
-  "supportedTypes": ["movie", "tv"],
-  "filename": "providers/animeav1.js",
-  "enabled": true,
-  "contentLanguage": ["es", "ja"],
-  "formats": ["m3u8"]
+  "manifestVersion": 1,
+  "name": "AnimeAV1 Providers",
+  "version": "1.0.1",
+  "description": "Proveedor de anime en español para Nuvio.",
+  "providers": [
+    {
+      "id": "animeav1",
+      "name": "AnimeAV1",
+      "description": "Anime en español (SUB y Latino) desde AnimeAV1",
+      "version": "1.0.1",
+      "author": "TuNombre",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animeav1.js",
+      "enabled": true,
+      "logo": "https://animeav1.com/favicon.ico",
+      "contentLanguage": [
+        "es",
+        "ja"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Nuvio",
+        "Anime",
+        "Español",
+        "SUB",
+        "LAT",
+        "M3U8"
+      ]
+    }
+  ],
+  "author": "TuNombre"
 }
