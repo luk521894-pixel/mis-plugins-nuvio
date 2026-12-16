@@ -1,0 +1,12 @@
+{
+  "id": "animeav1",
+  "name": "AnimeAV1",
+  "description": "Anime en español (SUB y Latino) desde AnimeAV1",
+  "version": "1.0.0",
+  "author": "TuNombre",
+  "supportedTypes": ["movie", "tv"],
+  "filename": "providers/animeav1.js",
+  "enabled": true,
+  "contentLanguage": ["es", "ja"],
+  "formats": ["m3u8"]
+}
